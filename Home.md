@@ -1,8 +1,8 @@
 ## Features
  WineStarter initial menu | This is the main start window
  ------------------ | -------------------
- [[/capture/start.png]] | User can choose between the main feature (**Creat**) and secondary (**Modify**).
-  * **Edit z Wine bottle**: Edit a configuration file for an already exiting prefix.
+ [[/capture/start.png]] | User can choose between the main feature (**Create**) and secondary (**Modify**).
+  * **Edit a Wine bottle**: Edit a configuration file for an already exiting prefix.
   * **Edit or create a desktop file**: Edit a existing prefix's desktop file or create one from scratch.
   * **Change font colors**: Edit YAD window fonts color and type. Adjust window width.
   * **Restart features**: Restart selected options (winecfg,etc)) for the chosen prefix. 
@@ -14,7 +14,7 @@
  Main section edit menu | ...
  ------------------ | -------------------
  [[/capture/first_dispaly.png]] | This the main section configuration menu. 
- **Prefix features tab** | **Wine bianry tab**
+ **Prefix features tab** | **Wine binary tab**
  [[/capture/prefix_conf.png]] | [[/capture/binary_conf.png]]
  **Wine register tab** | **Nvidia environment variables basic sets**
  [[/capture/reg_conf.png]] | [[/capture/nvidia_basic.png]]
@@ -24,10 +24,10 @@
  [[/capture/color_chooser.png]] | [[/capture/desktop_file_editor.png]]
  
 ## Known Issues
- When found, unsolved issues will be announced here. Checked box are solved.
+When found, unsolved issues will be announced here. Checked box are solved.
  
- [ ] Some times, when reconfiguring a prefix config file, unchecked box in Main section menu are not re-inserted in the new configuration file. This is not fatal, but really anoying.
- [ ] It happens that YAD crash when creating tabs for an unknown reason. Rare.
+ - [ ] Some times, when reconfiguring a prefix config file, unchecked box in Main section menu are not re-inserted in the new configuration file. This is not fatal, but really anoying.
+ - [ ] It happens that YAD crash when creating tabs for an unknown reason. Rare.
 
 ## Known working Conf files
 We post here all game and application working configuration files. Users are welcome to submit theirs through Github Pull request page.
