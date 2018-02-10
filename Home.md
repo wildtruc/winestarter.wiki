@@ -2,10 +2,12 @@
  WineStarter initial menu | This is the main start window
  ------------------ | -------------------
  [[/capture/start.png]] | User can choose between the main feature (**Create**) and secondary (**Modify**).
+  * **Create a New Wine prefix**: Create a configuration file for a new prefix.
   * **Edit a Wine bottle**: Edit a configuration file for an already exiting prefix.
   * **Edit or create a desktop file**: Edit a existing prefix's desktop file or create one from scratch.
   * **Change font colors**: Edit YAD window fonts color and type. Adjust window width.
-  * **Restart features**: Restart selected options (winecfg,etc)) for the chosen prefix. 
+  * **Restart features**: Restart selected options (winecfg,etc)) for the chosen prefix.
+  * **Wine Bottles Management**: Rename, clone, remove Wine prefix.
  
  Initial prefix and conf file creation | Pre-existing conf file selector
  ------------------ | -------------------
@@ -13,7 +15,7 @@
  
  Main section edit menu | ...
  ------------------ | -------------------
- [[/capture/first_dispaly.png]] | This the main section configuration menu. 
+ [[/capture/first_display.png]] | This the main section configuration menu. 
  **Prefix features tab** | **Wine binary tab**
  [[/capture/prefix_conf.png]] | [[/capture/binary_conf.png]]
  **Wine register tab** | **Nvidia environment variables basic sets**
@@ -22,6 +24,8 @@
  [[/capture/nvidia_extra.png]] | [[/capture/end_game.png]]
  **Font color and type editor** | **Desktop file editor**
  [[/capture/color_chooser.png]] | [[/capture/desktop_file_editor.png]]
+  **Restart Features display** | **Prefix manager**
+ [[/capture/restart.png]] | [[/capture/rename.png]]
  
 ## Known Issues
 When found, unsolved issues will be announced here. Checked box are solved.
@@ -30,7 +34,7 @@ When found, unsolved issues will be announced here. Checked box are solved.
  - [ ] It happens that YAD crash when creating tabs for an unknown reason. Rare.
 
 ## Known working Conf files
-We post here all game and application working configuration files. Users are welcome to submit theirs through Github Pull request page.
+We post here all known games and applications working configuration files. Users are welcome to submit theirs through Github Pull request page. Let sharing.
 
 All posted configuration files are usable whith just lauching winestarter knowing that default prefix directory is user's HOME. For this, use the model just below and send.
 
