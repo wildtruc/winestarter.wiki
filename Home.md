@@ -56,10 +56,10 @@ If you want your config template posted here, add the following after licence te
 ### Know working templates
 
  - **[STEAM](configs/wine.STEAM64.conf)** template. Wine 64bit prefix: Full working.
-  - Wine 3.6-1-staging
+   - Wine 3.6-1-staging
  - **[Final Fantasy XIV Online](configs/wine.FFXIV_64.conf)** template, Wine 64bit prefix: Full working.
-  - Wine 1.9.23-1-staging (low hardware or high fps)
-  - Wine 2.10-1-staging (stable, moderte fps)
-  - Wine 3.1-devel, Wine 3.3-1-staging
+   - Wine 1.9.23-1-staging (low hardware or high fps)
+   - Wine 2.10-1-staging (stable, moderte fps)
+   - Wine 3.1-devel, Wine 3.3-1-staging
  
 
