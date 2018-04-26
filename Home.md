@@ -38,4 +38,23 @@ We post here all known games and applications working configuration files. Users
 
 All posted configuration files are usable whith just lauching winestarter knowing that default prefix directory is user's HOME. For this, use the model just below and send.
 
-_coming soon_
+If you want your config template posted here, add the following after licence text:
+```
+## uploader: your[at]mail[dot]net
+## hardware (use phoronix-test-suite for best details):
+## CPU:
+## Motherboard:
+## Chipset:
+## RAM: 
+## Disk: 
+## Graphics:
+
+## comment: 
+## Tips:
+## Warnings: 
+```
+### Know working templates
+
+ - **STEAM** template. Wine 64bit prefix: Full working. [[/configs/wine.STEAM64.conf]]
+ - **Final Fantasy XIV Online** template, Wine 64bit prefix: Full working. [[/configs/wine.FFXIV_64.conf]]
+
