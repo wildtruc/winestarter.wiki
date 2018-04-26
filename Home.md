@@ -55,6 +55,6 @@ If you want your config template posted here, add the following after licence te
 ```
 ### Know working templates
 
- - **STEAM** template. Wine 64bit prefix: Full working. [[/configs/wine.STEAM64.conf]]
- - **Final Fantasy XIV Online** template, Wine 64bit prefix: Full working. [[/configs/wine.FFXIV_64.conf]]
+ - **[STEAM](/configs/wine.STEAM64.conf)** template. Wine 64bit prefix: Full working.
+ - **[Final Fantasy XIV Online](/configs/wine.FFXIV_64.conf)** template, Wine 64bit prefix: Full working.
 
