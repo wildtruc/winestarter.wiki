@@ -65,6 +65,6 @@ If you want your config template posted here, add the following after licence te
    - Wine 1.9.23-1-staging (low hardware or high fps, could crash).
    - Wine 2.10-1-staging (stable, moderte fps).
    - Wine 3.1-devel, Wine 3.3-1-staging.
-   
- 
+- **[Call of Duty 4 Modern Warfare](configs/wine.COD4MW.conf)** template, Wine 32bit prefix: Full working, Bonus graphics.
+   - Wine 3.7-1-staging.
 
