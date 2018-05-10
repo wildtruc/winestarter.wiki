@@ -54,7 +54,6 @@ If you want your config template posted here, add the following after licence te
 ## Warnings: 
 ```
 ### Know working templates
-
  - **[STEAM](configs/wine.STEAM64.conf)** template. Wine 64bit prefix: Full working.
    - Wine 3.6-1-staging.
    - Intalled games:
@@ -67,4 +66,5 @@ If you want your config template posted here, add the following after licence te
    - Wine 3.1-devel, Wine 3.3-1-staging.
 - **[Call of Duty 4 Modern Warfare](configs/wine.COD4MW.conf)** template, Wine 32bit prefix: Full working, Bonus graphics.
    - Wine 3.7-1-staging.
-
+- **[Battle Field 3](configs/wine.BF3.conf)** template, Wine 64bit prefix: Full working DX11, Medium graphics.
+   - Wine 3.7-1-staging.
