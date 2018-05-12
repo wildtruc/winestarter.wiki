@@ -68,3 +68,6 @@ If you want your config template posted here, add the following after licence te
    - Wine 3.7-1-staging.
 - **[Battle Field 3](configs/wine.BF3.conf)** template, Wine 64bit prefix: Full working DX11, Medium graphics.
    - Wine 3.7-1-staging.
+- **[Medal of Honor 2010](configs/wine.MOH_64.conf)** template, Wine 64bit prefix: Full working, High graphics, keys binding issues.
+   - Wine 3.7-1-staging.
+
